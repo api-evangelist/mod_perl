@@ -64,24 +64,34 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-mod_perl is an Apache HTTP Server module that embeds a Perl interpreter into the Apache web server, enabling high-performance Perl-based web applications and CGI scripting.
+mod_perl is an Apache HTTP Server module that embeds a Perl interpreter directly into the Apache web server, allowing developers to write high‑performance Perl‑based web applications and CGI scripts. It provides a persistent Perl environment within the server process, reducing the overhead of starting a separate interpreter for each request and enabling tighter integration with Apache’s request handling. The project is maintained by the Apache Software Foundation and is released under the Apache License, offering an open‑source solution for extending Apache with Perl functionality.
 
-**Areas:** Apache · Perl · Web Server · CGI
+**Areas:** Apache · Mod Perl · Perl · Web Server · CGI
 
 ## mod_perl on APIs.io
 
 Everything profiled for mod_perl is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mod_perl/](https://apis.io/providers/mod_perl/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [mod_perl API](https://apis.io/apis/mod_perl/mod_perl-api/) — mod_perl API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-21); not the provider's own document.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [mod_perl API Rules](https://apis.io/rules/mod_perl/mod_perl-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Mod_Perl Domain Security](https://apis.io/security/mod_perl/mod_perl-domain-security/)
-- [Mod_Perl Vulnerability Disclosure](https://apis.io/security/mod_perl/mod_perl-vulnerability-disclosure/)
+- [mod_perl Domain Security](https://apis.io/security/mod_perl/mod_perl-domain-security/)
+- [mod_perl Vulnerability Disclosure](https://apis.io/security/mod_perl/mod_perl-vulnerability-disclosure/)
 
 ## Where to find this API
 
@@ -89,17 +99,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://perl.apache.org/)
 - [Documentation](https://perl.apache.org/docs/index.html)
+- [Support](https://perl.apache.org/help/index.html)
+- [Blog](https://security.apache.org/blog)
+- [Security](https://www.apache.org/security)
+- [Privacy policy](https://privacy.apache.org/policies/privacy-policy-public.html)
+- [Status](https://status.apache.org/)
 
 ## API Evangelist rating
 
-**Kin Score 5.1** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 7.2** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 30.4 |
+| Discoverability | 39.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 9.5 |
 | Access clarity | 0.0 |
 
@@ -126,6 +141,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
